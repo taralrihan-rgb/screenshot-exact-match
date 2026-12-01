@@ -33,3 +33,10 @@
 - [x] Cross-project document-reference validation without state changes
 - [x] Separate document registration timestamps from null upload timestamps
 - [x] Run full tests, typecheck, lint, production build, and focused browser verification
+
+## PB Infra multi-department assessment (planning only)
+- [x] Inspect existing implementation and previous role/backend blueprint
+- [x] Prepare compatible catalogue, versioned snapshot, security and migration design
+- [x] Define small implementation phases and acceptance tests without changing the app
+- [ ] Complete exact checklist source inventory — blocked on the “PB Infra work” Word document and authority mapping confirmation
+- [ ] Implementation — paused pending new design approval and source/security decisions
